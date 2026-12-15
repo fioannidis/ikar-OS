@@ -38,7 +38,7 @@ Designed for Raspberry Pi (OS / Kali / Debian / Ubuntu) and Linux laptops.
 ## Quick Install (Raspberry Pi OS / Kali / Debian / Ubuntu)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ikaros.git
+git clone https://github.com/fioannidis/ikaros.git
 cd ikaros
 chmod +x install.sh
 sudo ./install.sh
