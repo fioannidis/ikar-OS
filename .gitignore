@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.log
+.ikaros/
+loot/
+uploads/
+*.pcap
+web_auth.json
+web_cert.pem
+web_key.pem
+ir_qe_config.json
+state.json
+custom_commands.json
+.DS_Store
